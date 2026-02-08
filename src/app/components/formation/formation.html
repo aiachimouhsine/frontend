@@ -1,0 +1,34 @@
+<h3>Add Formation</h3>
+
+<div style="border: 1px solid #04816a; padding: 15px; border-radius: 8px;">
+  
+  <div class="form-group">
+    <label>Title:</label>
+    <input [(ngModel)]="formation.intitule" placeholder="Ex: Master AI" style="display:block; margin-bottom:10px;">
+  </div>
+
+  <div class="form-group">
+    <label>School:</label>
+    <input [(ngModel)]="formation.etablissement" placeholder="Ex: MIT" style="display:block; margin-bottom:10px;">
+  </div>
+
+  <div class="form-group">
+    <label>Start Year:</label>
+    <input [(ngModel)]="formation.anneeDebut" placeholder="Ex: 2020" style="display:block; margin-bottom:10px;">
+  </div>
+
+  <div class="form-group">
+    <label>End Year:</label>
+    <input [(ngModel)]="formation.anneeFin" placeholder="Ex: 2022" style="display:block; margin-bottom:10px;">
+  </div>
+
+  <div class="form-group">
+    <label>Description:</label>
+    <textarea [(ngModel)]="formation.description" placeholder="Details..." style="display:block; width: 100%; margin-bottom:10px;"></textarea>
+  </div>
+
+  <button (click)="addFormation()" style="background: rgb(5, 133, 150); color: white; padding: 10px;">
+    + Add Diploma
+  </button>
+
+</div>

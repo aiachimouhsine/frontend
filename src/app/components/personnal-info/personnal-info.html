@@ -1,0 +1,45 @@
+<h3>Personal Info</h3>
+
+<mat-form-field appearance="fill">
+  <mat-label>Nom</mat-label>
+  <input matInput [(ngModel)]="personalInfo.nom">
+</mat-form-field>
+
+<mat-form-field appearance="fill">
+  <mat-label>Prénom</mat-label>
+  <input matInput [(ngModel)]="personalInfo.prenom">
+</mat-form-field>
+
+<mat-form-field appearance="fill">
+  <mat-label>Email</mat-label>
+  <input matInput [(ngModel)]="personalInfo.email">
+</mat-form-field>
+
+<mat-form-field appearance="fill">
+  <mat-label>Téléphone</mat-label>
+  <input matInput [(ngModel)]="personalInfo.telephone">
+</mat-form-field>
+
+<mat-form-field appearance="fill">
+  <mat-label>Adresse</mat-label>
+  <input matInput [(ngModel)]="personalInfo.adresse">
+</mat-form-field>
+
+<div style="margin: 20px 0; padding: 10px; border: 1px dashed #ccc; border-radius: 5px;">
+  <label style="font-weight: bold; display: block; margin-bottom: 5px;">Profile Photo:</label>
+  
+  <input type="file" (change)="onFileSelected($event)" accept="image/*">
+  
+  <div *ngIf="personalInfo.photo" style="margin-top: 10px; display: flex; align-items: center; gap: 10px;">
+    <img [src]="personalInfo.photo" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+    <span style="color: green; font-size: 0.9em;">✅ Photo Ready to Save</span>
+  </div>
+</div>
+
+<button mat-raised-button color="primary" (click)="save()">
+  Save Personal Info
+</button>
+
+<div *ngIf="saved" style="color: green; margin-top: 10px; font-weight: bold;">
+   Personal info saved successfully!
+</div>

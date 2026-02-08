@@ -1,0 +1,36 @@
+<div style="display: flex; gap: 20px;">
+  
+  <div style="flex: 1;">
+    <app-personnal-info></app-personnal-info>
+  </div>
+
+  <div style="flex: 1;">
+    <app-formation></app-formation>
+  </div>
+
+</div>
+<!--<hr style="margin-top: 50px; border-top: 3px solid #333;>">
+
+<div style="background: #f4f4f4; padding: 20px; border-radius: 8px;">
+  <h2>Live Preview</h2>
+  
+  <p><strong>Name:</strong> {{ cv.getCv().nom }} {{ cv.getCv().prenom }}</p>
+  <p><strong>Email:</strong> {{ cv.getCv().email }}</p>
+  <p><strong>Phone:</strong> {{ cv.getCv().telephone }}</p>
+  <p><strong>Address:</strong> {{ cv.getCv().adresse }}</p>
+
+  <h3>Formations</h3>
+  <div *ngFor="let f of cv.getCv().formations">
+    <ul>
+      <li>
+        <strong>{{ f.intitule }}</strong> at {{ f.etablissement }} 
+        ({{ f.anneeDebut }} - {{ f.anneeFin }})
+        <p>{{ f.description }}</p>
+      </li>
+    </ul>
+  </div>
+  
+  <button (click)="cv.savePersonalInfo()" style="margin-top: 20px; padding: 10px; background: green; color: white;">
+    💾 Force Save to Database
+  </button>
+</div>-->
